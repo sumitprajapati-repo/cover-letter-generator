@@ -1,0 +1,17 @@
+{
+  "name": "Jane Smith",
+  "email": "jane.smith@email.com",
+  "phone": "+1 (555) 123-4567",
+  "linkedin": "linkedin.com/in/janesmith",
+  "portfolio": "janesmith.dev",
+  "location": "San Francisco, CA",
+  "current_role": "Senior Software Engineer",
+  "years_experience": "5 years",
+  "industry": "Technology / Software Development",
+  "key_skills": "\n- Python, JavaScript, TypeScript\n- React, Node.js, Django\n- AWS, Docker, Kubernetes\n- PostgreSQL, MongoDB, Redis\n- Agile/Scrum methodologies\n",
+  "achievements": "\n- Led a team of 5 developers to deliver a $2M project 2 weeks ahead of schedule\n- Reduced application load time by 40% through optimization efforts\n- Open source contributor with 3 projects having 1000+ stars on GitHub\n- Speaker at 2 tech conferences on cloud architecture\n",
+  "education": "\n- B.S. Computer Science, Stanford University, 2019\n- AWS Certified Solutions Architect - Professional\n",
+  "career_summary": "Passionate software engineer with expertise in building scalable web applications. Looking for opportunities to lead technical initiatives and mentor junior developers while solving challenging problems.",
+  "soft_skills": "\n- Technical leadership\n- Cross-functional collaboration\n- Problem-solving\n- Mentoring\n- Communication\n",
+  "tools_technologies": "\n- Python, JavaScript, TypeScript, Go\n- React, Vue.js, Next.js\n- AWS, GCP, Azure\n- Docker, Kubernetes, Terraform\n- Git, CI/CD, Jenkins\n"
+}
